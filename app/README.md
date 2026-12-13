@@ -45,6 +45,18 @@ make windows   # cross-compiled .exe    -> build/bin/baseline-manager.exe
 make test
 ```
 
+With [Nix](https://nixos.org) (flakes enabled) nothing else is needed. From
+anywhere in this repo:
+
+```sh
+nix run            # build and start the app
+nix profile add    # install it, with an app menu entry
+nix develop        # shell with Go, GTK and WebKit for the make commands above
+```
+
+The package is in `packaging/package.nix`. After changing `go.mod`, update its
+`vendorHash`. `nix flake update` moves to newer Go, GTK and WebKit versions.
+
 macOS builds need to be done on a Mac (`go build -tags desktop,production`).
 
 ## Installing on the workstation
