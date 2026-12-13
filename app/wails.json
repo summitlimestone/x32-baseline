@@ -1,0 +1,12 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "baseline-manager",
+  "outputfilename": "baseline-manager",
+  "frontend:dir": "frontend",
+  "frontend:install": "",
+  "frontend:build": "",
+  "assetdir": "frontend/dist",
+  "author": {
+    "name": "SCLC Tech Team"
+  }
+}

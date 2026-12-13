@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Baseline Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>Baseline Manager</span>
+    </div>
+    <div id="sync" class="sync" role="status" aria-live="polite"></div>
+  </header>
+
+  <nav class="sidenav" aria-label="Sections">
+    <button data-view="changes" class="active">
+      <span>Unsaved changes</span><span id="badge" class="badge" hidden></span>
+    </button>
+    <button data-view="history"><span>History &amp; rollback</span></button>
+    <button data-view="usb"><span>USB stick</span></button>
+    <button data-view="console"><span>Console</span><span class="beta">beta</span></button>
+    <button data-view="settings"><span>Settings</span></button>
+  </nav>
+
+  <main id="main">
+    <!-- Unsaved changes -->
+    <section id="view-changes" class="view">
+      <div class="view-head">
+        <div>
+          <h1>Unsaved changes</h1>
+          <p class="sub">What's different from the last backup.</p>
+        </div>
+        <div class="actions">
+          <button id="btn-discard-all" class="ghost danger" disabled>Undo all changes…</button>
+          <button id="btn-save" class="primary big" disabled>Save backup</button>
+        </div>
+      </div>
+      <div class="toolbar">
+        <input id="changes-find" type="search" placeholder="Find a channel, bus or setting…" aria-label="Filter changes">
+      </div>
+      <div id="changes-body"></div>
+    </section>
+
+    <!-- History -->
+    <section id="view-history" class="view" hidden>
+      <div class="history">
+        <div class="hfilters tagbar" id="history-filters"></div>
+        <aside class="history-list">
+          <ol id="history-items" class="entries"></ol>
+        </aside>
+        <div id="history-detail" class="history-detail">
+          <div class="empty">Pick a backup on the left to see what changed.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- USB -->
+    <section id="view-usb" class="view" hidden>
+      <div class="view-head">
+        <div>
+          <h1>USB stick</h1>
+          <p class="sub">Move scenes and presets between this computer and the console with a USB stick.</p>
+        </div>
+      </div>
+      <div class="cards2">
+        <div class="panel">
+          <h2>From the console</h2>
+          <p>On the X32, save the scene (and any channel presets) to the USB stick, plug it in here, then pick the files.</p>
+          <ul class="hint">
+            <li>A scene file (<code>.scn</code>) becomes the <b>baseline</b>.</li>
+            <li>Channel presets (<code>.chn</code>) go into the presets folder.</li>
+          </ul>
+          <p>Nothing is backed up until you review the changes and press <b>Save backup</b>.</p>
+          <button id="btn-import" class="primary">Choose files…</button>
+        </div>
+        <div class="panel">
+          <h2>To the console</h2>
+          <p>Copy the current baseline scene and every preset onto a USB stick so you can load them on the X32.</p>
+          <button id="btn-export">Copy to USB stick…</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Console -->
+    <section id="view-console" class="view" hidden>
+      <div class="view-head">
+        <div>
+          <h1>Console <span class="beta">beta</span></h1>
+          <p class="sub">Read settings from the X32 or send them to it over the network.</p>
+        </div>
+      </div>
+      <div class="notice warn">
+        <b>Not tested on a real console yet.</b> Try it when nothing is live: before a rehearsal, never during a service.
+        Sending to the console changes the live mix straight away.
+      </div>
+      <div class="panel">
+        <h2>Connection</h2>
+        <div class="row">
+          <label class="field grow"><span>Console IP address</span>
+            <input id="console-ip" placeholder="e.g. 192.168.1.50" inputmode="decimal"></label>
+          <button id="btn-console-test">Test connection</button>
+        </div>
+        <div id="console-status" class="muted"></div>
+      </div>
+      <div class="cards2">
+        <div class="panel">
+          <h2>Baseline scene</h2>
+          <p><b>Read from console</b> copies the console's current settings into the baseline. You'll then see what changed before saving a backup.</p>
+          <p><b>Send to console</b> sets the console to match the baseline on this computer, including any unsaved changes.</p>
+          <div class="row">
+            <button id="btn-console-read">Read from console</button>
+            <button id="btn-console-send" class="danger">Send to console…</button>
+          </div>
+        </div>
+        <div class="panel">
+          <h2>Channel presets</h2>
+          <div class="row">
+            <label class="field grow"><span>Preset</span><select id="console-preset"></select></label>
+            <label class="field"><span>Channel</span><input id="console-ch" type="number" min="1" max="32" value="1" class="num"></label>
+          </div>
+          <label class="field" id="console-newname-wrap" hidden><span>New preset name</span><input id="console-newname" placeholder="e.g. Vox - Jamie"></label>
+          <div class="row">
+            <button id="btn-preset-read">Read channel into preset</button>
+            <button id="btn-preset-send" class="danger">Send preset to channel…</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Settings -->
+    <section id="view-settings" class="view" hidden>
+      <div class="view-head"><div><h1>Settings</h1></div></div>
+      <div class="panel">
+        <h2>Baseline folder</h2>
+        <p id="set-repo" class="mono"></p>
+        <p class="muted">Backups are uploaded to GitHub as <span id="set-account" class="mono"></span>. Each backup also records who saved it.</p>
+        <button id="btn-choose-repo">Choose folder…</button>
+      </div>
+      <div class="panel">
+        <h2>People</h2>
+        <p class="muted">Names offered when saving a backup. New names are added automatically.</p>
+        <ul id="set-people" class="people"></ul>
+      </div>
+    </section>
+  </main>
+
+  <div id="progress" class="progress" hidden>
+    <div class="progress-label"></div>
+    <div class="progress-track"><div class="progress-fill"></div></div>
+  </div>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <dialog id="dialog"></dialog>
+
+  <script src="eq.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
