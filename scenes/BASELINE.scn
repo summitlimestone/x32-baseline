@@ -1,4 +1,4 @@
-#4.0# "BASELINE" "" %000000000 1                                                                                               
+#4.0# "BASELINE" "" %000000000 1
 /config/chlink OFF OFF OFF OFF OFF OFF OFF OFF OFF OFF OFF OFF OFF OFF OFF OFF
 /config/auxlink ON ON ON ON
 /config/fxlink ON ON ON ON
@@ -30,11 +30,11 @@
 /config/userctrl/C GN
 /config/userctrl/C/enc "F40" "F42" "F36" "F34"
 /config/userctrl/C/btn "O40" "O42" "O36" "O34" "P0051" "X101" "P3600" "T6"
-/config/tape 0.5 0.0 ON
+/config/tape 0.0 0.0 ON
 /config/amixenable ON ON
 /config/dp48 %0000 0 AESA
 /config/dp48/assign 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-/config/dp48/link 0 1 0 0 0 0 1 1 0 1 0 0 0 0 1 1 0 0 0 0 1 0 0 0
+/config/dp48/link 1 1 0 0 0 0 1 1 1 1 0 0 0 0 1 1 0 0 0 0 1 0 0 0
 /config/dp48/grpname "" "" "" "" "" "" "" "" "" "" "" ""
 /ch/01/config "Synth" 1 BL 6
 /ch/01/delay OFF   0.3
@@ -56,12 +56,12 @@
 /ch/01/mix/04 ON   -oo
 /ch/01/mix/05 ON   -oo +0 <-EQ 0
 /ch/01/mix/06 ON   0.0
-/ch/01/mix/07 ON   -oo +0 POST 0
+/ch/01/mix/07 ON   -oo +0 PRE 0
 /ch/01/mix/08 ON   -oo
 /ch/01/mix/09 OFF   -oo +0 PRE 0
 /ch/01/mix/10 OFF   -oo
-/ch/01/mix/11 ON -26.5 +0 PRE 0
-/ch/01/mix/12 ON -26.5
+/ch/01/mix/11 ON -34.0 +0 PRE 0
+/ch/01/mix/12 ON -34.0
 /ch/01/mix/13 ON   -oo +0 POST 0
 /ch/01/mix/14 ON   -oo
 /ch/01/mix/15 ON -87.0 +0 POST 0
@@ -88,7 +88,7 @@
 /ch/02/mix/04 ON   -oo
 /ch/02/mix/05 ON   -oo +0 <-EQ 0
 /ch/02/mix/06 ON   0.0
-/ch/02/mix/07 ON   -oo +0 POST 0
+/ch/02/mix/07 ON   -oo +0 PRE 0
 /ch/02/mix/08 ON   -oo
 /ch/02/mix/09 OFF   -oo +0 PRE 0
 /ch/02/mix/10 OFF   -oo
@@ -113,19 +113,19 @@
 /ch/03/eq/2 PEQ 496.6 +0.00 2.0
 /ch/03/eq/3 PEQ 2k89 +0.00 0.9
 /ch/03/eq/4 HShv 10k02 +0.00 2.0
-/ch/03/mix ON  -0.3 ON +0 OFF   -oo
+/ch/03/mix ON  -5.7 ON +0 OFF   -oo
 /ch/03/mix/01 ON   -oo -100 EQ-> 0
 /ch/03/mix/02 ON   -oo
 /ch/03/mix/03 ON   -oo -100 EQ-> 0
 /ch/03/mix/04 ON   -oo
 /ch/03/mix/05 ON   0.0 +0 <-EQ 0
 /ch/03/mix/06 ON   -oo
-/ch/03/mix/07 ON   -oo -100 POST 0
+/ch/03/mix/07 ON   -oo -100 PRE 0
 /ch/03/mix/08 ON   -oo
 /ch/03/mix/09 OFF   -oo -100 PRE 0
 /ch/03/mix/10 OFF   -oo
-/ch/03/mix/11 ON -15.0 +0 PRE 0
-/ch/03/mix/12 ON -15.0
+/ch/03/mix/11 ON -19.5 +0 PRE 0
+/ch/03/mix/12 ON -19.5
 /ch/03/mix/13 ON   -oo -100 POST 0
 /ch/03/mix/14 ON   -oo
 /ch/03/mix/15 ON  -9.3 -100 POST 0
@@ -142,29 +142,29 @@
 /ch/04/insert OFF POST OFF
 /ch/04/eq ON
 /ch/04/eq/1 PEQ 133.7 -4.00  10
-/ch/04/eq/2 VEQ 232.3 +2.50 2.5
-/ch/04/eq/3 VEQ 1k02 +0.00 2.4
+/ch/04/eq/2 VEQ 266.7 -3.50 8.2
+/ch/04/eq/3 VEQ 2k51 -2.75 1.6
 /ch/04/eq/4 HCut 9k03 +0.00 2.0
-/ch/04/mix ON  -7.1 ON -8 OFF   -oo
+/ch/04/mix ON   0.0 ON +0 OFF   -oo
 /ch/04/mix/01 ON   -oo +0 EQ-> 0
 /ch/04/mix/02 ON   -oo
 /ch/04/mix/03 ON   -oo +0 EQ-> 0
 /ch/04/mix/04 ON   -oo
 /ch/04/mix/05 ON   -oo +0 <-EQ 0
 /ch/04/mix/06 ON   -oo
-/ch/04/mix/07 ON   -oo +0 POST 0
+/ch/04/mix/07 ON   -oo +0 PRE 0
 /ch/04/mix/08 ON   -oo
 /ch/04/mix/09 OFF   -oo +0 PRE 0
 /ch/04/mix/10 OFF   -oo
-/ch/04/mix/11 ON  -6.8 +0 PRE 0
-/ch/04/mix/12 ON  -6.8
+/ch/04/mix/11 ON  -8.8 +0 PRE 0
+/ch/04/mix/12 ON  -8.8
 /ch/04/mix/13 ON   -oo +0 POST 0
 /ch/04/mix/14 ON   -oo
 /ch/04/mix/15 ON  +0.3 +0 POST 0
 /ch/04/mix/16 ON   -oo
 /ch/04/grp %01000001 %000000
 /ch/04/automix OFF  +0.0
-/ch/05/config "Elec" 1 YE 4
+/ch/05/config "Elec 1" 1 YE 4
 /ch/05/delay OFF   0.3
 /ch/05/preamp +0.0 OFF ON 24  92
 /ch/05/gate ON GATE -47.0 48.0 1  502  983 0
@@ -177,26 +177,26 @@
 /ch/05/eq/2 PEQ 240.5 -8.00 6.1
 /ch/05/eq/3 PEQ 1k49 -2.25 1.0
 /ch/05/eq/4 HShv 7k60 +1.25 2.0
-/ch/05/mix ON  -5.6 ON +6 OFF   -oo
+/ch/05/mix OFF   -oo ON +0 OFF   -oo
 /ch/05/mix/01 ON   -oo +0 EQ-> 0
 /ch/05/mix/02 ON   -oo
 /ch/05/mix/03 ON   -oo +0 EQ-> 0
 /ch/05/mix/04 ON   -oo
 /ch/05/mix/05 ON   -oo +0 <-EQ 0
 /ch/05/mix/06 ON   -oo
-/ch/05/mix/07 ON   -oo +0 POST 0
+/ch/05/mix/07 ON   -oo +0 PRE 0
 /ch/05/mix/08 ON   -oo
 /ch/05/mix/09 OFF   -oo +0 PRE 0
 /ch/05/mix/10 OFF   -oo
-/ch/05/mix/11 ON -13.0 +0 PRE 0
-/ch/05/mix/12 ON -13.0
+/ch/05/mix/11 OFF   -oo +0 PRE 0
+/ch/05/mix/12 OFF   -oo
 /ch/05/mix/13 ON   -oo +0 POST 0
 /ch/05/mix/14 ON   -oo
 /ch/05/mix/15 ON   -oo +0 POST 0
 /ch/05/mix/16 ON   -oo
 /ch/05/grp %00100001 %000000
 /ch/05/automix OFF  +0.0
-/ch/06/config "Elec" 1 YE 13
+/ch/06/config "Elec 2" 1 YE 13
 /ch/06/delay OFF   0.5
 /ch/06/preamp +0.0 OFF ON 24  92
 /ch/06/gate ON GATE -47.0 60.0 1  502  983 0
@@ -209,19 +209,19 @@
 /ch/06/eq/2 PEQ 224.4 -6.50  10
 /ch/06/eq/3 VEQ 550.8 +4.00 1.8
 /ch/06/eq/4 HShv 7k87 +1.00 1.9
-/ch/06/mix OFF   -oo ON +2 OFF   -oo
+/ch/06/mix ON  -2.3 ON +0 OFF   -oo
 /ch/06/mix/01 ON   -oo +0 EQ-> 0
 /ch/06/mix/02 ON   -oo
 /ch/06/mix/03 ON   -oo +0 EQ-> 0
 /ch/06/mix/04 ON   -oo
 /ch/06/mix/05 ON   -oo +14 <-EQ 0
 /ch/06/mix/06 ON   -oo
-/ch/06/mix/07 ON   -oo +0 POST 0
+/ch/06/mix/07 ON   -oo +0 PRE 0
 /ch/06/mix/08 ON   -oo
 /ch/06/mix/09 OFF   -oo +0 PRE 0
 /ch/06/mix/10 OFF   -oo
-/ch/06/mix/11 OFF   -oo +0 PRE 0
-/ch/06/mix/12 OFF   -oo
+/ch/06/mix/11 ON -15.0 +0 PRE 0
+/ch/06/mix/12 ON -15.0
 /ch/06/mix/13 ON   -oo +0 POST 0
 /ch/06/mix/14 ON   -oo
 /ch/06/mix/15 ON   -oo +0 POST 0
@@ -233,27 +233,27 @@
 /ch/07/preamp +0.0 OFF ON 24  32
 /ch/07/gate ON GATE -53.5 60.0 1  502  983 0
 /ch/07/gate/filter OFF 3.0 990.9
-/ch/07/dyn ON COMP PEAK LOG -12.0 4.0 1 0.00 10 10.0  151 POST 0 100 OFF
+/ch/07/dyn ON COMP PEAK LOG -12.5 5.0 1 0.00 10 10.0  151 POST 0 100 OFF
 /ch/07/dyn/filter OFF 3.0 990.9
 /ch/07/insert OFF POST OFF
 /ch/07/eq ON
-/ch/07/eq/1 PEQ 38.6 +3.25 2.0
-/ch/07/eq/2 VEQ 88.3 -3.00 4.1
-/ch/07/eq/3 VEQ 677.7 +0.00 2.0
-/ch/07/eq/4 HCut 3k31 -15.0 2.0
-/ch/07/mix ON  -2.4 ON +4 OFF   -oo
+/ch/07/eq/1 PEQ 38.6 +4.00 2.0
+/ch/07/eq/2 VEQ 85.3 -3.25 4.1
+/ch/07/eq/3 VEQ 170.2 +2.25 2.0
+/ch/07/eq/4 PEQ 3k31 +0.00 2.0
+/ch/07/mix ON  -2.2 ON +0 OFF   -oo
 /ch/07/mix/01 ON   -oo +0 EQ-> 0
 /ch/07/mix/02 ON   -oo
 /ch/07/mix/03 ON   -oo +0 EQ-> 0
 /ch/07/mix/04 ON   -oo
 /ch/07/mix/05 ON   -oo +0 <-EQ 0
 /ch/07/mix/06 ON   -oo
-/ch/07/mix/07 ON   -oo +0 POST 0
+/ch/07/mix/07 ON   -oo +0 PRE 0
 /ch/07/mix/08 ON   -oo
 /ch/07/mix/09 OFF   -oo +0 PRE 0
 /ch/07/mix/10 OFF   -oo
-/ch/07/mix/11 ON -21.5 +0 PRE 0
-/ch/07/mix/12 ON -21.5
+/ch/07/mix/11 ON -15.0 +0 PRE 0
+/ch/07/mix/12 ON -15.0
 /ch/07/mix/13 ON   -oo +0 POST 0
 /ch/07/mix/14 ON   -oo
 /ch/07/mix/15 ON   -oo +0 POST 0
@@ -280,12 +280,12 @@
 /ch/08/mix/04 ON   -oo
 /ch/08/mix/05 ON   -oo +0 <-EQ 0
 /ch/08/mix/06 ON   -oo
-/ch/08/mix/07 ON   -oo +0 POST 0
+/ch/08/mix/07 ON   -oo +0 PRE 0
 /ch/08/mix/08 ON   -oo
-/ch/08/mix/09 OFF -40.0 +0 PRE 0
-/ch/08/mix/10 OFF -40.0
-/ch/08/mix/11 OFF -19.0 +0 PRE 0
-/ch/08/mix/12 OFF -19.0
+/ch/08/mix/09 OFF   -oo +0 PRE 0
+/ch/08/mix/10 OFF   -oo
+/ch/08/mix/11 ON -32.0 +0 PRE 0
+/ch/08/mix/12 ON -32.0
 /ch/08/mix/13 ON   -oo +0 POST 0
 /ch/08/mix/14 ON   -oo
 /ch/08/mix/15 ON   -oo +0 POST 0
@@ -305,14 +305,14 @@
 /ch/09/eq/2 VEQ 108.7 +5.00 4.1
 /ch/09/eq/3 VEQ 677.7 +2.75 2.0
 /ch/09/eq/4 HCut 3k31 -15.0 2.0
-/ch/09/mix OFF   -oo ON +4 OFF   -oo
+/ch/09/mix OFF   -oo ON +0 OFF   -oo
 /ch/09/mix/01 ON   -oo +0 EQ-> 0
 /ch/09/mix/02 ON   -oo
 /ch/09/mix/03 ON   -oo +0 EQ-> 0
 /ch/09/mix/04 ON   -oo
 /ch/09/mix/05 ON   -oo +0 <-EQ 0
 /ch/09/mix/06 ON   -oo
-/ch/09/mix/07 ON   -oo +0 POST 0
+/ch/09/mix/07 ON   -oo +0 PRE 0
 /ch/09/mix/08 ON   -oo
 /ch/09/mix/09 OFF   -oo +0 PRE 0
 /ch/09/mix/10 OFF   -oo
@@ -344,7 +344,7 @@
 /ch/10/mix/04 ON   -oo
 /ch/10/mix/05 ON   -oo +0 <-EQ 0
 /ch/10/mix/06 ON   -oo
-/ch/10/mix/07 ON   -oo +0 POST 0
+/ch/10/mix/07 ON   -oo +0 PRE 0
 /ch/10/mix/08 ON   -oo
 /ch/10/mix/09 ON  -3.3 +0 PRE 0
 /ch/10/mix/10 ON  -3.3
@@ -358,28 +358,28 @@
 /ch/10/automix OFF  +0.0
 /ch/11/config "Vox L" 1 WH 9
 /ch/11/delay OFF   0.3
-/ch/11/preamp +0.0 OFF ON 24  84
+/ch/11/preamp +0.0 OFF ON 24 121
 /ch/11/gate ON GATE -80.0 60.0 1  502  983 0
 /ch/11/gate/filter OFF 3.0 990.9
 /ch/11/dyn ON COMP PEAK LOG -25.5 4.0 3 3.50 35 10.0  151 POST 0 100 OFF
 /ch/11/dyn/filter OFF 3.0 990.9
 /ch/11/insert OFF POST OFF
 /ch/11/eq ON
-/ch/11/eq/1 PEQ 170.2 -2.25 3.5
-/ch/11/eq/2 PEQ 363.9 -1.50 3.7
-/ch/11/eq/3 PEQ 1k44 -2.25 4.1
+/ch/11/eq/1 PEQ 216.8 +1.25 2.6
+/ch/11/eq/2 PEQ 550.8 -1.50 3.7
+/ch/11/eq/3 PEQ 1k72 -0.25 4.1
 /ch/11/eq/4 HShv 6k39 +2.50 2.0
-/ch/11/mix OFF   -oo ON -4 OFF   -oo
+/ch/11/mix ON  -5.8 ON +0 OFF   -oo
 /ch/11/mix/01 ON   -oo +0 EQ-> 0
 /ch/11/mix/02 ON   -oo
 /ch/11/mix/03 ON   -oo +0 EQ-> 0
 /ch/11/mix/04 ON   -oo
 /ch/11/mix/05 ON   -oo +0 <-EQ 0
 /ch/11/mix/06 ON   -oo
-/ch/11/mix/07 ON   -oo +0 POST 0
-/ch/11/mix/08 ON   -oo
-/ch/11/mix/09 OFF   -oo +0 PRE 0
-/ch/11/mix/10 OFF   -oo
+/ch/11/mix/07 ON   -oo +0 PRE 0
+/ch/11/mix/08 ON  -1.5
+/ch/11/mix/09 ON  -7.0 +0 PRE 0
+/ch/11/mix/10 ON  -7.0
 /ch/11/mix/11 OFF   -oo +0 PRE 0
 /ch/11/mix/12 OFF   -oo
 /ch/11/mix/13 ON  +0.5 +0 POST 0
@@ -401,17 +401,17 @@
 /ch/12/eq/2 PEQ 924.8 +1.50 2.0
 /ch/12/eq/3 PEQ 2k27 +2.00 2.0
 /ch/12/eq/4 HShv 9k35 +0.75 2.0
-/ch/12/mix ON   0.0 ON +0 OFF   -oo
+/ch/12/mix OFF  -2.6 ON +0 OFF   -oo
 /ch/12/mix/01 ON   -oo +0 EQ-> 0
 /ch/12/mix/02 ON   -oo
 /ch/12/mix/03 ON   -oo +0 EQ-> 0
 /ch/12/mix/04 ON   -oo
 /ch/12/mix/05 ON   -oo +0 <-EQ 0
 /ch/12/mix/06 ON   -oo
-/ch/12/mix/07 ON   -oo +0 POST 0
-/ch/12/mix/08 ON   -oo
-/ch/12/mix/09 ON  +3.8 +0 PRE 0
-/ch/12/mix/10 ON  +3.8
+/ch/12/mix/07 ON   -oo +0 PRE 0
+/ch/12/mix/08 ON  -1.8
+/ch/12/mix/09 ON   0.0 +0 PRE 0
+/ch/12/mix/10 ON   0.0
 /ch/12/mix/11 OFF   -oo +0 PRE 0
 /ch/12/mix/12 OFF   -oo
 /ch/12/mix/13 ON  +1.3 +0 POST 0
@@ -425,25 +425,25 @@
 /ch/13/preamp +0.0 OFF ON 24 124
 /ch/13/gate ON GATE -68.0 60.0 1  502  983 0
 /ch/13/gate/filter OFF 3.0 990.9
-/ch/13/dyn ON COMP PEAK LOG -27.0 4.0 2 6.50 39 10.0  173 POST 0 100 OFF
+/ch/13/dyn ON COMP PEAK LOG -29.0 5.0 2 6.50 39 10.0  173 POST 0 100 OFF
 /ch/13/dyn/filter OFF 3.0 990.9
 /ch/13/insert OFF POST OFF
 /ch/13/eq ON
-/ch/13/eq/1 PEQ 295.8 -4.50 7.8
-/ch/13/eq/2 PEQ 701.5 -1.75 4.5
+/ch/13/eq/1 PEQ 295.8 -4.50 6.4
+/ch/13/eq/2 PEQ 863.0 -1.75 4.5
 /ch/13/eq/3 PEQ 1k91 -1.75 2.0
 /ch/13/eq/4 HShv 5k97 +0.50 2.0
-/ch/13/mix ON  -2.1 ON +0 OFF   -oo
+/ch/13/mix ON  -3.4 ON +0 OFF   -oo
 /ch/13/mix/01 ON   -oo +0 EQ-> 0
 /ch/13/mix/02 ON   -oo
 /ch/13/mix/03 ON   -oo +0 EQ-> 0
 /ch/13/mix/04 ON   -oo
 /ch/13/mix/05 ON   -oo +0 <-EQ 0
 /ch/13/mix/06 ON   -oo
-/ch/13/mix/07 ON   -oo +0 POST 0
-/ch/13/mix/08 ON   -oo
-/ch/13/mix/09 ON  +1.0 +0 PRE 0
-/ch/13/mix/10 ON  +1.0
+/ch/13/mix/07 ON   -oo +0 PRE 0
+/ch/13/mix/08 ON  -1.0
+/ch/13/mix/09 ON  -7.8 +0 PRE 0
+/ch/13/mix/10 ON  -7.8
 /ch/13/mix/11 OFF   -oo +0 PRE 0
 /ch/13/mix/12 OFF   -oo
 /ch/13/mix/13 ON  +1.3 +0 POST 0
@@ -461,21 +461,21 @@
 /ch/14/dyn/filter OFF 3.0 990.9
 /ch/14/insert OFF POST OFF
 /ch/14/eq ON
-/ch/14/eq/1 PEQ 295.8 -4.25  10
+/ch/14/eq/1 PEQ 266.7 -4.25  10
 /ch/14/eq/2 PEQ 532.1 -0.75 1.8
 /ch/14/eq/3 VEQ 1k72 +3.25 2.1
 /ch/14/eq/4 HShv 7k34 +0.25 2.0
-/ch/14/mix ON  -7.5 ON +2 OFF   -oo
+/ch/14/mix ON  -4.7 ON +0 OFF   -oo
 /ch/14/mix/01 ON   -oo +0 EQ-> 0
 /ch/14/mix/02 ON   -oo
 /ch/14/mix/03 ON   -oo +0 EQ-> 0
 /ch/14/mix/04 ON   -oo
 /ch/14/mix/05 ON   -oo +14 <-EQ 0
 /ch/14/mix/06 ON   -oo
-/ch/14/mix/07 ON   -oo +0 POST 0
-/ch/14/mix/08 ON   -oo
-/ch/14/mix/09 ON  -6.5 +0 PRE 0
-/ch/14/mix/10 ON  -6.5
+/ch/14/mix/07 ON   -oo +0 PRE 0
+/ch/14/mix/08 ON  -1.8
+/ch/14/mix/09 ON  -3.0 +0 PRE 0
+/ch/14/mix/10 ON  -3.0
 /ch/14/mix/11 OFF   -oo +0 PRE 0
 /ch/14/mix/12 OFF   -oo
 /ch/14/mix/13 ON  +0.8 +0 POST 0
@@ -497,17 +497,17 @@
 /ch/15/eq/2 PEQ 632.5 -1.75 3.2
 /ch/15/eq/3 PEQ 3k20 +0.75 2.0
 /ch/15/eq/4 HShv 7k60 +3.75 2.0
-/ch/15/mix ON -12.5 ON +4 OFF   -oo
+/ch/15/mix OFF   -oo ON +0 OFF   -oo
 /ch/15/mix/01 ON   -oo +0 EQ-> 0
 /ch/15/mix/02 ON   -oo
 /ch/15/mix/03 ON   -oo +0 EQ-> 0
 /ch/15/mix/04 ON   -oo
 /ch/15/mix/05 ON   -oo +0 <-EQ 0
 /ch/15/mix/06 ON   -oo
-/ch/15/mix/07 ON   -oo +0 POST 0
-/ch/15/mix/08 ON   -oo
-/ch/15/mix/09 ON  -5.8 +0 PRE 0
-/ch/15/mix/10 ON  -5.8
+/ch/15/mix/07 ON   -oo +0 PRE 0
+/ch/15/mix/08 ON  -2.0
+/ch/15/mix/09 OFF   -oo +0 PRE 0
+/ch/15/mix/10 OFF   -oo
 /ch/15/mix/11 OFF   -oo +0 PRE 0
 /ch/15/mix/12 OFF   -oo
 /ch/15/mix/13 ON   0.0 +0 POST 0
@@ -526,20 +526,20 @@
 /ch/16/insert OFF POST OFF
 /ch/16/eq ON
 /ch/16/eq/1 LShv 351.6 +1.00 3.1
-/ch/16/eq/2 PEQ 677.7 -1.50 3.7
+/ch/16/eq/2 PEQ 266.7 -6.50  10
 /ch/16/eq/3 VEQ 1k66 +1.50 4.3
 /ch/16/eq/4 HShv 7k60 -0.25 2.0
-/ch/16/mix OFF  -4.4 ON +0 OFF   -oo
+/ch/16/mix OFF  -6.2 ON +0 OFF   -oo
 /ch/16/mix/01 ON   -oo +0 EQ-> 0
 /ch/16/mix/02 ON   -oo
 /ch/16/mix/03 ON   -oo +0 EQ-> 0
 /ch/16/mix/04 ON   -oo
 /ch/16/mix/05 ON   -oo +0 <-EQ 0
 /ch/16/mix/06 ON   -oo
-/ch/16/mix/07 ON   -oo +0 POST 0
+/ch/16/mix/07 ON   -oo +0 PRE 0
 /ch/16/mix/08 ON   -oo
-/ch/16/mix/09 ON  -1.0 +0 PRE 0
-/ch/16/mix/10 ON  -1.0
+/ch/16/mix/09 ON  -1.3 +0 PRE 0
+/ch/16/mix/10 ON  -1.3
 /ch/16/mix/11 OFF   -oo +0 PRE 0
 /ch/16/mix/12 OFF   -oo
 /ch/16/mix/13 ON   -oo +0 POST 0
@@ -564,16 +564,16 @@
 /ch/17/mix ON  -5.4 ON +0 OFF   -oo
 /ch/17/mix/01 ON   -oo +0 EQ-> 0
 /ch/17/mix/02 ON   -oo
-/ch/17/mix/03 ON  -2.5 +0 EQ-> 0
-/ch/17/mix/04 ON  -2.5
+/ch/17/mix/03 ON  -8.0 +0 EQ-> 0
+/ch/17/mix/04 ON  -8.0
 /ch/17/mix/05 ON   -oo +0 <-EQ 0
 /ch/17/mix/06 ON   -oo
-/ch/17/mix/07 ON   -oo +0 POST 0
+/ch/17/mix/07 ON   -oo +0 PRE 0
 /ch/17/mix/08 ON   -oo
 /ch/17/mix/09 OFF   -oo +0 PRE 0
 /ch/17/mix/10 OFF   -oo
-/ch/17/mix/11 ON -25.5 +0 PRE 0
-/ch/17/mix/12 ON -25.5
+/ch/17/mix/11 ON -22.0 +0 PRE 0
+/ch/17/mix/12 ON -22.0
 /ch/17/mix/13 ON   -oo +0 POST 0
 /ch/17/mix/14 ON   -oo
 /ch/17/mix/15 ON   -oo +0 POST 0
@@ -596,16 +596,16 @@
 /ch/18/mix ON  -8.1 ON +0 OFF   -oo
 /ch/18/mix/01 ON   -oo +0 EQ-> 0
 /ch/18/mix/02 ON   -oo
-/ch/18/mix/03 ON -21.0 +0 EQ-> 0
-/ch/18/mix/04 ON -21.0
+/ch/18/mix/03 ON -29.0 +0 EQ-> 0
+/ch/18/mix/04 ON -29.0
 /ch/18/mix/05 ON   -oo +0 <-EQ 0
 /ch/18/mix/06 ON   -oo
-/ch/18/mix/07 ON   -oo +0 POST 0
+/ch/18/mix/07 ON   -oo +0 PRE 0
 /ch/18/mix/08 ON   -oo
 /ch/18/mix/09 OFF   -oo +0 PRE 0
 /ch/18/mix/10 OFF   -oo
-/ch/18/mix/11 ON -26.0 +0 PRE 0
-/ch/18/mix/12 ON -26.0
+/ch/18/mix/11 ON -20.0 +0 PRE 0
+/ch/18/mix/12 ON -20.0
 /ch/18/mix/13 ON   -oo +0 POST 0
 /ch/18/mix/14 ON   -oo
 /ch/18/mix/15 ON   -oo +0 POST 0
@@ -628,16 +628,16 @@
 /ch/19/mix ON  -7.4 ON +0 OFF   -oo
 /ch/19/mix/01 ON   -oo +0 EQ-> 0
 /ch/19/mix/02 ON   -oo
-/ch/19/mix/03 ON  -8.5 +0 EQ-> 0
-/ch/19/mix/04 ON  -8.5
+/ch/19/mix/03 ON -13.0 +0 EQ-> 0
+/ch/19/mix/04 ON -13.0
 /ch/19/mix/05 ON   -oo +0 <-EQ 0
 /ch/19/mix/06 ON   -oo
-/ch/19/mix/07 ON   -oo +0 POST 0
+/ch/19/mix/07 ON   -oo +0 PRE 0
 /ch/19/mix/08 ON   -oo
 /ch/19/mix/09 OFF   -oo +0 PRE 0
 /ch/19/mix/10 OFF   -oo
-/ch/19/mix/11 ON -11.5 +0 PRE 0
-/ch/19/mix/12 ON -11.5
+/ch/19/mix/11 ON -14.5 +0 PRE 0
+/ch/19/mix/12 ON -14.5
 /ch/19/mix/13 ON   -oo +0 POST 0
 /ch/19/mix/14 ON   -oo
 /ch/19/mix/15 ON   -oo +0 POST 0
@@ -660,16 +660,16 @@
 /ch/20/mix ON  -7.7 ON -4 OFF   -oo
 /ch/20/mix/01 ON   -oo +0 EQ-> 0
 /ch/20/mix/02 ON   -oo
-/ch/20/mix/03 ON  -8.5 -64 EQ-> 0
-/ch/20/mix/04 ON  -8.5
+/ch/20/mix/03 ON -16.0 -64 EQ-> 0
+/ch/20/mix/04 ON -16.0
 /ch/20/mix/05 ON   -oo +0 <-EQ 0
 /ch/20/mix/06 ON   -oo
-/ch/20/mix/07 ON   -oo +0 POST 0
+/ch/20/mix/07 ON   -oo +0 PRE 0
 /ch/20/mix/08 ON   -oo
 /ch/20/mix/09 OFF   -oo +0 PRE 0
 /ch/20/mix/10 OFF   -oo
-/ch/20/mix/11 ON  -9.0 +0 PRE 0
-/ch/20/mix/12 ON  -9.0
+/ch/20/mix/11 ON -11.0 +0 PRE 0
+/ch/20/mix/12 ON -11.0
 /ch/20/mix/13 ON   -oo +0 POST 0
 /ch/20/mix/14 ON   -oo
 /ch/20/mix/15 ON   -oo +0 POST 0
@@ -692,16 +692,16 @@
 /ch/21/mix ON  -9.2 ON +4 OFF   -oo
 /ch/21/mix/01 ON   -oo +0 EQ-> 0
 /ch/21/mix/02 ON   -oo
-/ch/21/mix/03 ON  -6.0 +60 EQ-> 0
-/ch/21/mix/04 ON  -6.0
+/ch/21/mix/03 ON -12.0 +60 EQ-> 0
+/ch/21/mix/04 ON -12.0
 /ch/21/mix/05 ON   -oo +0 <-EQ 0
 /ch/21/mix/06 ON   -oo
-/ch/21/mix/07 ON   -oo +0 POST 0
+/ch/21/mix/07 ON   -oo +0 PRE 0
 /ch/21/mix/08 ON   -oo
 /ch/21/mix/09 OFF   -oo +0 PRE 0
 /ch/21/mix/10 OFF   -oo
-/ch/21/mix/11 ON -10.0 +0 PRE 0
-/ch/21/mix/12 ON -10.0
+/ch/21/mix/11 ON -13.0 +0 PRE 0
+/ch/21/mix/12 ON -13.0
 /ch/21/mix/13 ON   -oo +0 POST 0
 /ch/21/mix/14 ON   -oo
 /ch/21/mix/15 ON   -oo +0 POST 0
@@ -721,19 +721,19 @@
 /ch/22/eq/2 PEQ 496.6 +0.00 2.0
 /ch/22/eq/3 PEQ 1k97 +0.00 2.0
 /ch/22/eq/4 HShv 4k68 +6.25 2.0
-/ch/22/mix ON -14.8 ON -10 OFF   -oo
+/ch/22/mix ON  -9.7 ON -10 OFF   -oo
 /ch/22/mix/01 ON   -oo +0 EQ-> 0
 /ch/22/mix/02 ON   -oo
-/ch/22/mix/03 ON -11.0 -18 EQ-> 0
-/ch/22/mix/04 ON -11.0
+/ch/22/mix/03 ON -21.0 -18 EQ-> 0
+/ch/22/mix/04 ON -21.0
 /ch/22/mix/05 ON   -oo +0 <-EQ 0
 /ch/22/mix/06 ON   -oo
-/ch/22/mix/07 ON   -oo +0 POST 0
+/ch/22/mix/07 ON   -oo +0 PRE 0
 /ch/22/mix/08 ON   -oo
 /ch/22/mix/09 OFF   -oo +0 PRE 0
 /ch/22/mix/10 OFF   -oo
-/ch/22/mix/11 ON -16.5 +0 PRE 0
-/ch/22/mix/12 ON -16.5
+/ch/22/mix/11 ON -22.5 +0 PRE 0
+/ch/22/mix/12 ON -22.5
 /ch/22/mix/13 ON   -oo +0 POST 0
 /ch/22/mix/14 ON   -oo
 /ch/22/mix/15 ON   -oo +0 POST 0
@@ -756,16 +756,16 @@
 /ch/23/mix ON -16.2 ON +10 OFF   -oo
 /ch/23/mix/01 ON   -oo +0 EQ-> 0
 /ch/23/mix/02 ON   -oo
-/ch/23/mix/03 ON -11.0 +18 EQ-> 0
-/ch/23/mix/04 ON -11.0
+/ch/23/mix/03 ON -20.5 +18 EQ-> 0
+/ch/23/mix/04 ON -20.5
 /ch/23/mix/05 ON   -oo +0 <-EQ 0
 /ch/23/mix/06 ON   -oo
-/ch/23/mix/07 ON   -oo +0 POST 0
+/ch/23/mix/07 ON   -oo +0 PRE 0
 /ch/23/mix/08 ON   -oo
 /ch/23/mix/09 OFF   -oo +0 PRE 0
 /ch/23/mix/10 OFF   -oo
-/ch/23/mix/11 ON -16.5 +0 PRE 0
-/ch/23/mix/12 ON -16.5
+/ch/23/mix/11 ON -21.5 +0 PRE 0
+/ch/23/mix/12 ON -21.5
 /ch/23/mix/13 ON   -oo +0 POST 0
 /ch/23/mix/14 ON   -oo
 /ch/23/mix/15 ON   -oo +0 POST 0
@@ -792,7 +792,7 @@
 /ch/24/mix/04 ON   -oo
 /ch/24/mix/05 ON   -oo +0 <-EQ 0
 /ch/24/mix/06 ON   -oo
-/ch/24/mix/07 ON   -oo +0 POST 0
+/ch/24/mix/07 ON   -oo +0 PRE 0
 /ch/24/mix/08 ON   -oo
 /ch/24/mix/09 OFF   -oo +0 PRE 0
 /ch/24/mix/10 OFF   -oo
@@ -820,12 +820,12 @@
 /ch/25/mix ON   -oo ON +0 OFF   -oo
 /ch/25/mix/01 ON   -oo +0 EQ-> 0
 /ch/25/mix/02 ON   -oo
-/ch/25/mix/03 ON   0.0 +0 EQ-> 0
-/ch/25/mix/04 ON   0.0
+/ch/25/mix/03 ON  +5.5 +0 EQ-> 0
+/ch/25/mix/04 ON  +5.5
 /ch/25/mix/05 ON   -oo +0 <-EQ 0
 /ch/25/mix/06 ON   -oo
-/ch/25/mix/07 ON   -oo +0 POST 0
-/ch/25/mix/08 ON  -0.5
+/ch/25/mix/07 ON   -oo +0 PRE 0
+/ch/25/mix/08 ON  +0.3
 /ch/25/mix/09 OFF   -oo +0 PRE 0
 /ch/25/mix/10 OFF   -oo
 /ch/25/mix/11 OFF   -oo +0 PRE 0
@@ -856,7 +856,7 @@
 /ch/26/mix/04 ON   -oo
 /ch/26/mix/05 ON   -oo +0 <-EQ 0
 /ch/26/mix/06 ON   -oo
-/ch/26/mix/07 ON   -oo +0 POST 0
+/ch/26/mix/07 ON   -oo +0 PRE 0
 /ch/26/mix/08 ON   -oo
 /ch/26/mix/09 OFF   -oo +0 PRE 0
 /ch/26/mix/10 OFF   -oo
@@ -888,7 +888,7 @@
 /ch/27/mix/04 ON   -oo
 /ch/27/mix/05 ON   -oo +0 <-EQ 0
 /ch/27/mix/06 ON   -oo
-/ch/27/mix/07 ON   -oo +0 POST 0
+/ch/27/mix/07 ON   -oo +0 PRE 0
 /ch/27/mix/08 ON   -oo
 /ch/27/mix/09 OFF   -oo +0 PRE 0
 /ch/27/mix/10 OFF   -oo
@@ -920,7 +920,7 @@
 /ch/28/mix/04 ON   -oo
 /ch/28/mix/05 ON   -oo +0 <-EQ 0
 /ch/28/mix/06 ON   -oo
-/ch/28/mix/07 ON   -oo +0 POST 0
+/ch/28/mix/07 ON   -oo +0 PRE 0
 /ch/28/mix/08 ON   -oo
 /ch/28/mix/09 OFF   -oo +0 PRE 0
 /ch/28/mix/10 OFF   -oo
@@ -952,7 +952,7 @@
 /ch/29/mix/04 ON   -oo
 /ch/29/mix/05 ON   -oo +0 <-EQ 0
 /ch/29/mix/06 ON   -oo
-/ch/29/mix/07 ON   -oo +0 POST 0
+/ch/29/mix/07 ON   -oo +0 PRE 0
 /ch/29/mix/08 ON   -oo
 /ch/29/mix/09 OFF   -oo +0 PRE 0
 /ch/29/mix/10 OFF   -oo
@@ -984,7 +984,7 @@
 /ch/30/mix/04 ON   -oo
 /ch/30/mix/05 ON   -oo +0 <-EQ 0
 /ch/30/mix/06 ON   -oo
-/ch/30/mix/07 ON   -oo +0 POST 0
+/ch/30/mix/07 ON   -oo +0 PRE 0
 /ch/30/mix/08 ON   -oo
 /ch/30/mix/09 OFF   -oo +0 PRE 0
 /ch/30/mix/10 OFF   -oo
@@ -1016,7 +1016,7 @@
 /ch/31/mix/04 ON   -oo
 /ch/31/mix/05 ON   -oo +0 <-EQ 0
 /ch/31/mix/06 ON   -oo
-/ch/31/mix/07 ON   -oo +0 POST 0
+/ch/31/mix/07 ON   -oo +0 PRE 0
 /ch/31/mix/08 ON   -oo
 /ch/31/mix/09 OFF   -oo +0 PRE 0
 /ch/31/mix/10 OFF   -oo
@@ -1048,7 +1048,7 @@
 /ch/32/mix/04 ON   -oo
 /ch/32/mix/05 ON   -oo +0 <-EQ 0
 /ch/32/mix/06 ON   -oo
-/ch/32/mix/07 ON   -oo +0 POST 0
+/ch/32/mix/07 ON   -oo +0 PRE 0
 /ch/32/mix/08 ON   -oo
 /ch/32/mix/09 OFF   -oo +0 PRE 0
 /ch/32/mix/10 OFF   -oo
@@ -1074,7 +1074,7 @@
 /auxin/01/mix/04 ON   -oo
 /auxin/01/mix/05 ON   -oo -100 <-EQ 0
 /auxin/01/mix/06 ON   -oo
-/auxin/01/mix/07 ON   -oo -100 POST 0
+/auxin/01/mix/07 ON   -oo -100 PRE 0
 /auxin/01/mix/08 ON   -oo
 /auxin/01/mix/09 OFF   -oo -100 PRE 0
 /auxin/01/mix/10 OFF   -oo
@@ -1099,7 +1099,7 @@
 /auxin/02/mix/04 ON   -oo
 /auxin/02/mix/05 ON   -oo +100 <-EQ 0
 /auxin/02/mix/06 ON   -oo
-/auxin/02/mix/07 ON   -oo +100 POST 0
+/auxin/02/mix/07 ON   -oo +100 PRE 0
 /auxin/02/mix/08 ON   -oo
 /auxin/02/mix/09 OFF   -oo +100 PRE 0
 /auxin/02/mix/10 OFF   -oo
@@ -1112,22 +1112,22 @@
 /auxin/02/grp %00000000 %000000
 /auxin/03/config "Slides L" 1 WHi 29
 /auxin/03/preamp +0.0 OFF
-/auxin/03/eq OFF
+/auxin/03/eq ON
 /auxin/03/eq/1 PEQ 124.7 +0.00 3.9
 /auxin/03/eq/2 PEQ 496.6 +0.00 2.0
-/auxin/03/eq/3 VEQ 1k97 +0.75 2.0
-/auxin/03/eq/4 HShv 8k43 -15.0 2.0
-/auxin/03/mix OFF   -oo ON -100 OFF   -oo
+/auxin/03/eq/3 PEQ 8k14 -6.50  10
+/auxin/03/eq/4 HCut 6k39 -15.0  10
+/auxin/03/mix OFF -26.1 ON -100 OFF   -oo
 /auxin/03/mix/01 ON   -oo -100 PRE 0
 /auxin/03/mix/02 ON   -oo
 /auxin/03/mix/03 ON   -oo -100 PRE 0
 /auxin/03/mix/04 ON   -oo
 /auxin/03/mix/05 ON   -oo -100 <-EQ 0
 /auxin/03/mix/06 ON   -oo
-/auxin/03/mix/07 ON   -oo -100 POST 0
+/auxin/03/mix/07 ON   -oo -100 PRE 0
 /auxin/03/mix/08 ON   -oo
-/auxin/03/mix/09 ON  -8.8 -100 PRE 0
-/auxin/03/mix/10 ON  -8.8
+/auxin/03/mix/09 ON -14.5 -100 PRE 0
+/auxin/03/mix/10 ON -14.5
 /auxin/03/mix/11 OFF  -6.0 -100 PRE 0
 /auxin/03/mix/12 OFF  -6.0
 /auxin/03/mix/13 ON   -oo -100 POST 0
@@ -1137,22 +1137,22 @@
 /auxin/03/grp %00000000 %000000
 /auxin/04/config "Slides R" 1 WHi 30
 /auxin/04/preamp +0.0 OFF
-/auxin/04/eq OFF
+/auxin/04/eq ON
 /auxin/04/eq/1 PEQ 124.7 +0.00 3.9
 /auxin/04/eq/2 PEQ 496.6 +0.00 2.0
-/auxin/04/eq/3 VEQ 1k97 +0.75 2.0
-/auxin/04/eq/4 HShv 8k43 -15.0 2.0
-/auxin/04/mix OFF   -oo ON +100 OFF   -oo
+/auxin/04/eq/3 PEQ 8k14 -6.50  10
+/auxin/04/eq/4 HCut 6k39 -15.0  10
+/auxin/04/mix OFF -26.1 ON +100 OFF   -oo
 /auxin/04/mix/01 ON   -oo +100 PRE 0
 /auxin/04/mix/02 ON   -oo
 /auxin/04/mix/03 ON   -oo +100 PRE 0
 /auxin/04/mix/04 ON   -oo
 /auxin/04/mix/05 ON   -oo +100 <-EQ 0
 /auxin/04/mix/06 ON   -oo
-/auxin/04/mix/07 ON   -oo +100 POST 0
+/auxin/04/mix/07 ON   -oo +100 PRE 0
 /auxin/04/mix/08 ON   -oo
-/auxin/04/mix/09 ON  -8.8 +100 PRE 0
-/auxin/04/mix/10 ON  -8.8
+/auxin/04/mix/09 ON -14.5 +100 PRE 0
+/auxin/04/mix/10 ON -14.5
 /auxin/04/mix/11 OFF  -6.0 +100 PRE 0
 /auxin/04/mix/12 OFF  -6.0
 /auxin/04/mix/13 ON   -oo +100 POST 0
@@ -1167,19 +1167,19 @@
 /auxin/05/eq/2 PEQ 417.9 +0.00 2.0
 /auxin/05/eq/3 PEQ 1k09 +0.00 1.8
 /auxin/05/eq/4 HShv 10k02 +0.00 2.0
-/auxin/05/mix ON -19.5 ON -100 OFF   -oo
+/auxin/05/mix ON -26.2 ON -100 OFF   -oo
 /auxin/05/mix/01 ON   -oo -100 PRE 0
 /auxin/05/mix/02 ON   -oo
 /auxin/05/mix/03 ON   -oo -100 PRE 0
 /auxin/05/mix/04 ON   -oo
 /auxin/05/mix/05 ON   -oo -100 <-EQ 0
 /auxin/05/mix/06 ON   -oo
-/auxin/05/mix/07 ON   -oo -100 POST 0
-/auxin/05/mix/08 ON -14.0
+/auxin/05/mix/07 ON   -oo -100 PRE 0
+/auxin/05/mix/08 ON -34.0
 /auxin/05/mix/09 OFF   -oo -100 PRE 0
 /auxin/05/mix/10 OFF   -oo
-/auxin/05/mix/11 ON -13.0 -100 PRE 0
-/auxin/05/mix/12 ON -13.0
+/auxin/05/mix/11 OFF -28.0 -100 PRE 0
+/auxin/05/mix/12 OFF -28.0
 /auxin/05/mix/13 ON   -oo -100 POST 0
 /auxin/05/mix/14 ON   -oo
 /auxin/05/mix/15 ON   -oo -100 POST 0
@@ -1192,19 +1192,19 @@
 /auxin/06/eq/2 PEQ 417.9 +0.00 2.0
 /auxin/06/eq/3 PEQ 1k09 +0.00 1.8
 /auxin/06/eq/4 HShv 10k02 +0.00 2.0
-/auxin/06/mix ON -19.5 ON +100 OFF   -oo
+/auxin/06/mix ON -26.2 ON +100 OFF   -oo
 /auxin/06/mix/01 ON   -oo +100 PRE 0
 /auxin/06/mix/02 ON   -oo
 /auxin/06/mix/03 ON   -oo +100 PRE 0
 /auxin/06/mix/04 ON   -oo
 /auxin/06/mix/05 ON   -oo +100 <-EQ 0
 /auxin/06/mix/06 ON   -oo
-/auxin/06/mix/07 ON   -oo +100 POST 0
-/auxin/06/mix/08 ON -14.0
+/auxin/06/mix/07 ON   -oo +100 PRE 0
+/auxin/06/mix/08 ON -34.0
 /auxin/06/mix/09 OFF   -oo +100 PRE 0
 /auxin/06/mix/10 OFF   -oo
-/auxin/06/mix/11 ON -13.0 +100 PRE 0
-/auxin/06/mix/12 ON -13.0
+/auxin/06/mix/11 OFF -28.0 +100 PRE 0
+/auxin/06/mix/12 OFF -28.0
 /auxin/06/mix/13 ON   -oo +100 POST 0
 /auxin/06/mix/14 ON   -oo
 /auxin/06/mix/15 ON   -oo +100 POST 0
@@ -1224,7 +1224,7 @@
 /auxin/07/mix/04 ON   -oo
 /auxin/07/mix/05 ON   -oo +0 <-EQ 0
 /auxin/07/mix/06 ON   -oo
-/auxin/07/mix/07 ON   -oo +0 POST 0
+/auxin/07/mix/07 ON   -oo +0 PRE 0
 /auxin/07/mix/08 ON   -oo
 /auxin/07/mix/09 OFF   -oo +0 PRE 0
 /auxin/07/mix/10 OFF   -oo
@@ -1249,7 +1249,7 @@
 /auxin/08/mix/04 ON   -oo
 /auxin/08/mix/05 ON   -oo +0 <-EQ 0
 /auxin/08/mix/06 ON   -oo
-/auxin/08/mix/07 ON   -oo +0 POST 0
+/auxin/08/mix/07 ON   -oo +0 PRE 0
 /auxin/08/mix/08 ON   -oo
 /auxin/08/mix/09 OFF   -oo +0 PRE 0
 /auxin/08/mix/10 OFF   -oo
@@ -1266,7 +1266,7 @@
 /fxrtn/01/eq/2 PEQ 496.6 +0.00 2.0
 /fxrtn/01/eq/3 PEQ 1k97 +0.00 2.0
 /fxrtn/01/eq/4 HShv 10k02 +0.00 2.0
-/fxrtn/01/mix OFF -15.0 ON -100 OFF   -oo
+/fxrtn/01/mix OFF  -9.6 ON -100 OFF   -oo
 /fxrtn/01/mix/01 ON   -oo +0 POST 0
 /fxrtn/01/mix/02 ON   -oo
 /fxrtn/01/mix/03 ON   -oo +0 POST 0
@@ -1275,8 +1275,8 @@
 /fxrtn/01/mix/06 ON   -oo
 /fxrtn/01/mix/07 ON   -oo +0 POST 0
 /fxrtn/01/mix/08 ON   -oo
-/fxrtn/01/mix/09 OFF -13.5 +0 POST 0
-/fxrtn/01/mix/10 OFF -13.5
+/fxrtn/01/mix/09 ON  -4.0 +0 POST 0
+/fxrtn/01/mix/10 ON  -4.0
 /fxrtn/01/mix/11 OFF   -oo +0 POST 0
 /fxrtn/01/mix/12 OFF   -oo
 /fxrtn/01/mix/13 ON   -oo +0 POST 0
@@ -1290,7 +1290,7 @@
 /fxrtn/02/eq/2 PEQ 496.6 +0.00 2.0
 /fxrtn/02/eq/3 PEQ 1k97 +0.00 2.0
 /fxrtn/02/eq/4 HShv 10k02 +0.00 2.0
-/fxrtn/02/mix OFF -15.0 ON +100 OFF   -oo
+/fxrtn/02/mix OFF  -9.6 ON +100 OFF   -oo
 /fxrtn/02/mix/01 ON   -oo +0 POST 0
 /fxrtn/02/mix/02 ON   -oo
 /fxrtn/02/mix/03 ON   -oo +0 POST 0
@@ -1299,8 +1299,8 @@
 /fxrtn/02/mix/06 ON   -oo
 /fxrtn/02/mix/07 ON   -oo +0 POST 0
 /fxrtn/02/mix/08 ON   -oo
-/fxrtn/02/mix/09 OFF -13.5 +0 POST 0
-/fxrtn/02/mix/10 OFF -13.5
+/fxrtn/02/mix/09 ON  -4.0 +0 POST 0
+/fxrtn/02/mix/10 ON  -4.0
 /fxrtn/02/mix/11 OFF   -oo +0 POST 0
 /fxrtn/02/mix/12 OFF   -oo
 /fxrtn/02/mix/13 ON   -oo +0 POST 0
@@ -1314,7 +1314,7 @@
 /fxrtn/03/eq/2 PEQ 496.6 +0.00 2.0
 /fxrtn/03/eq/3 PEQ 990.9 +0.00 2.0
 /fxrtn/03/eq/4 HShv 7k34 -14.7 2.0
-/fxrtn/03/mix OFF -23.9 ON -100 OFF   -oo
+/fxrtn/03/mix OFF -17.0 ON -100 OFF   -oo
 /fxrtn/03/mix/01 ON   -oo +0 POST 0
 /fxrtn/03/mix/02 ON   -oo
 /fxrtn/03/mix/03 ON   -oo +0 POST 0
@@ -1323,8 +1323,8 @@
 /fxrtn/03/mix/06 ON   -oo
 /fxrtn/03/mix/07 ON   -oo +0 POST 0
 /fxrtn/03/mix/08 ON   -oo
-/fxrtn/03/mix/09 OFF  -9.8 +0 POST 0
-/fxrtn/03/mix/10 OFF  -9.8
+/fxrtn/03/mix/09 ON  -2.8 +0 POST 0
+/fxrtn/03/mix/10 ON  -2.8
 /fxrtn/03/mix/11 OFF   -oo +0 POST 0
 /fxrtn/03/mix/12 OFF   -oo
 /fxrtn/03/mix/13 ON   -oo +0 POST 0
@@ -1338,7 +1338,7 @@
 /fxrtn/04/eq/2 PEQ 496.6 +0.00 2.0
 /fxrtn/04/eq/3 PEQ 990.9 +0.00 2.0
 /fxrtn/04/eq/4 HShv 7k34 -14.7 2.0
-/fxrtn/04/mix OFF -23.9 ON +100 OFF   -oo
+/fxrtn/04/mix OFF -17.0 ON +100 OFF   -oo
 /fxrtn/04/mix/01 ON   -oo +0 POST 0
 /fxrtn/04/mix/02 ON   -oo
 /fxrtn/04/mix/03 ON   -oo +0 POST 0
@@ -1347,8 +1347,8 @@
 /fxrtn/04/mix/06 ON   -oo
 /fxrtn/04/mix/07 ON   -oo +0 POST 0
 /fxrtn/04/mix/08 ON   -oo
-/fxrtn/04/mix/09 OFF  -9.8 +0 POST 0
-/fxrtn/04/mix/10 OFF  -9.8
+/fxrtn/04/mix/09 ON  -2.8 +0 POST 0
+/fxrtn/04/mix/10 ON  -2.8
 /fxrtn/04/mix/11 OFF   -oo +0 POST 0
 /fxrtn/04/mix/12 OFF   -oo
 /fxrtn/04/mix/13 ON   -oo +0 POST 0
@@ -1373,8 +1373,8 @@
 /fxrtn/05/mix/08 ON   -oo
 /fxrtn/05/mix/09 OFF   -oo +0 POST 0
 /fxrtn/05/mix/10 OFF   -oo
-/fxrtn/05/mix/11 ON -10.0 +0 POST 0
-/fxrtn/05/mix/12 ON -10.0
+/fxrtn/05/mix/11 ON -16.0 +0 POST 0
+/fxrtn/05/mix/12 ON -16.0
 /fxrtn/05/mix/13 ON   -oo +0 POST 0
 /fxrtn/05/mix/14 ON   -oo
 /fxrtn/05/mix/15 ON   -oo +0 POST 0
@@ -1397,8 +1397,8 @@
 /fxrtn/06/mix/08 ON   -oo
 /fxrtn/06/mix/09 OFF   -oo +0 POST 0
 /fxrtn/06/mix/10 OFF   -oo
-/fxrtn/06/mix/11 ON -10.0 +0 POST 0
-/fxrtn/06/mix/12 ON -10.0
+/fxrtn/06/mix/11 ON -16.0 +0 POST 0
+/fxrtn/06/mix/12 ON -16.0
 /fxrtn/06/mix/13 ON   -oo +0 POST 0
 /fxrtn/06/mix/14 ON   -oo
 /fxrtn/06/mix/15 ON   -oo +0 POST 0
@@ -1609,13 +1609,13 @@
 /bus/09/dyn/filter OFF 3.0 990.9
 /bus/09/insert OFF PRE OFF
 /bus/09/eq ON
-/bus/09/eq/1 LCut 112.5 -14.0 2.0
+/bus/09/eq/1 LCut 69.3 -15.0 2.0
 /bus/09/eq/2 PEQ 216.8 +0.00 2.0
-/bus/09/eq/3 PEQ 403.7 -0.50 2.5
+/bus/09/eq/3 PEQ 295.8 -6.50 5.3
 /bus/09/eq/4 PEQ 805.4 +0.50 1.9
-/bus/09/eq/5 PEQ 1k91 -0.50 2.0
-/bus/09/eq/6 HShv 4k85 -1.00 2.1
-/bus/09/mix OFF  -1.1 OFF -100 OFF   -oo
+/bus/09/eq/5 PEQ 2k43 -3.50 2.0
+/bus/09/eq/6 HShv 3k68 -3.00 2.1
+/bus/09/mix ON  -3.2 OFF -100 OFF   -oo
 /bus/09/mix/01 ON   0.0 -100 POST 0
 /bus/09/mix/02 ON   0.0
 /bus/09/mix/03 ON   -oo -100 POST 0
@@ -1628,13 +1628,13 @@
 /bus/10/dyn/filter OFF 3.0 990.9
 /bus/10/insert OFF PRE OFF
 /bus/10/eq ON
-/bus/10/eq/1 LCut 112.5 -14.0 2.0
+/bus/10/eq/1 LCut 69.3 -15.0 2.0
 /bus/10/eq/2 PEQ 216.8 +0.00 2.0
-/bus/10/eq/3 PEQ 403.7 -0.50 2.5
+/bus/10/eq/3 PEQ 295.8 -6.50 5.3
 /bus/10/eq/4 PEQ 805.4 +0.50 1.9
-/bus/10/eq/5 PEQ 1k91 -0.50 2.0
-/bus/10/eq/6 HShv 4k85 -1.00 2.1
-/bus/10/mix OFF  -1.1 OFF +100 OFF   -oo
+/bus/10/eq/5 PEQ 2k43 -3.50 2.0
+/bus/10/eq/6 HShv 3k68 -3.00 2.1
+/bus/10/mix ON  -3.2 OFF +100 OFF   -oo
 /bus/10/mix/01 ON   0.0 +100 POST 0
 /bus/10/mix/02 ON   0.0
 /bus/10/mix/03 ON   -oo +100 POST 0
@@ -1647,13 +1647,13 @@
 /bus/11/dyn/filter OFF 3.0 990.9
 /bus/11/insert OFF PRE OFF
 /bus/11/eq ON
-/bus/11/eq/1 LShv 69.3 -8.00 2.0
-/bus/11/eq/2 PEQ 266.7 +0.50 2.0
+/bus/11/eq/1 LShv 56.4 -2.00 2.4
+/bus/11/eq/2 PEQ 138.4 +3.00 2.0
 /bus/11/eq/3 PEQ 677.7 +0.00 2.0
 /bus/11/eq/4 PEQ 1k72 +0.00 2.0
 /bus/11/eq/5 PEQ 4k85 +0.00 2.0
 /bus/11/eq/6 HShv 10k02 +0.00 2.0
-/bus/11/mix ON  -5.1 OFF -100 OFF   -oo
+/bus/11/mix ON  -3.1 OFF -100 OFF   -oo
 /bus/11/mix/01 ON   0.0 -100 POST 0
 /bus/11/mix/02 ON   0.0
 /bus/11/mix/03 ON   -oo -100 POST 0
@@ -1666,13 +1666,13 @@
 /bus/12/dyn/filter OFF 3.0 990.9
 /bus/12/insert OFF PRE OFF
 /bus/12/eq ON
-/bus/12/eq/1 LShv 69.3 -8.00 2.0
-/bus/12/eq/2 PEQ 266.7 +0.50 2.0
+/bus/12/eq/1 LShv 56.4 -2.00 2.4
+/bus/12/eq/2 PEQ 138.4 +3.00 2.0
 /bus/12/eq/3 PEQ 677.7 +0.00 2.0
 /bus/12/eq/4 PEQ 1k72 +0.00 2.0
 /bus/12/eq/5 PEQ 4k85 +0.00 2.0
 /bus/12/eq/6 HShv 10k02 +0.00 2.0
-/bus/12/mix ON  -5.1 OFF +100 OFF   -oo
+/bus/12/mix ON  -3.1 OFF +100 OFF   -oo
 /bus/12/mix/01 ON   0.0 +100 POST 0
 /bus/12/mix/02 ON   0.0
 /bus/12/mix/03 ON   -oo +100 POST 0
@@ -1758,31 +1758,31 @@
 /bus/16/grp %00000000 %000000
 /mtx/01/config "To Stream L" 72 RD
 /mtx/01/preamp OFF
-/mtx/01/dyn ON COMP RMS LOG -28.0 3.0 3 6.00 1 10.0   5 POST 100 OFF
+/mtx/01/dyn ON COMP RMS LOG -29.0 3.0 3 5.00 1 10.0   5 POST 100 OFF
 /mtx/01/dyn/filter OFF 3.0 990.9
 /mtx/01/insert OFF PRE FX8L
-/mtx/01/eq OFF
-/mtx/01/eq/1 LShv 79.6 +0.00 2.0
-/mtx/01/eq/2 PEQ 158.9 +0.00 2.0
+/mtx/01/eq ON
+/mtx/01/eq/1 LShv 69.3 -3.50 2.0
+/mtx/01/eq/2 PEQ 240.5 +2.00 2.0
 /mtx/01/eq/3 PEQ 496.6 +0.00 2.0
-/mtx/01/eq/4 PEQ 1k97 +0.00 2.0
+/mtx/01/eq/4 PEQ 2k69 +1.00 2.0
 /mtx/01/eq/5 PEQ 5k02 +0.00 2.0
 /mtx/01/eq/6 HShv 10k02 +0.00 2.0
-/mtx/01/mix ON  -9.5
+/mtx/01/mix ON  -2.9
 /mtx/01/grp %00000000 %000000
 /mtx/02/config "To Stream R" 72 RD
 /mtx/02/preamp OFF
-/mtx/02/dyn ON COMP RMS LOG -28.0 3.0 3 6.00 1 10.0   5 POST 100 OFF
+/mtx/02/dyn ON COMP RMS LOG -29.0 3.0 3 5.00 1 10.0   5 POST 100 OFF
 /mtx/02/dyn/filter OFF 3.0 990.9
 /mtx/02/insert OFF PRE FX8R
-/mtx/02/eq OFF
-/mtx/02/eq/1 LShv 79.6 +0.00 2.0
-/mtx/02/eq/2 PEQ 158.9 +0.00 2.0
+/mtx/02/eq ON
+/mtx/02/eq/1 LShv 69.3 -3.50 2.0
+/mtx/02/eq/2 PEQ 240.5 +2.00 2.0
 /mtx/02/eq/3 PEQ 496.6 +0.00 2.0
-/mtx/02/eq/4 PEQ 1k97 +0.00 2.0
+/mtx/02/eq/4 PEQ 2k69 +1.00 2.0
 /mtx/02/eq/5 PEQ 5k02 +0.00 2.0
 /mtx/02/eq/6 HShv 10k02 +0.00 2.0
-/mtx/02/mix ON  -9.5
+/mtx/02/mix ON  -2.9
 /mtx/02/grp %00000000 %000000
 /mtx/03/config "" 72 RD
 /mtx/03/preamp OFF
@@ -1851,7 +1851,7 @@
 /main/st/eq/4 PEQ 1k97 +0.00 2.0
 /main/st/eq/5 PEQ 5k02 +0.00 2.0
 /main/st/eq/6 HShv 10k02 +0.00 2.0
-/main/st/mix ON  -7.6 +0
+/main/st/mix ON  -9.5 +0
 /main/st/mix/01 ON   -oo +0 POST 0
 /main/st/mix/02 ON   -oo
 /main/st/mix/03 ON   -oo +0 POST 0
@@ -1878,21 +1878,21 @@
 /main/m/mix/05 ON   -oo +0 POST 0
 /main/m/mix/06 ON   -oo
 /main/m/grp %00000000 %000000
-/dca/1 OFF  -8.8
+/dca/1 OFF   -oo
 /dca/1/config "Band" 1 MG
-/dca/2 OFF  +1.7
+/dca/2 OFF  -1.8
 /dca/2/config "Vocal" 1 WH
-/dca/3 ON  -5.0
+/dca/3 ON  -3.6
 /dca/3/config "DRUMS" 1 CY
-/dca/4 ON  -2.9
+/dca/4 ON  -3.6
 /dca/4/config "KEYS" 1 BL
 /dca/5 OFF   -oo
 /dca/5/config "" 1 OFF
 /dca/6 ON  -5.0
 /dca/6/config "EL-GUIT" 1 YE
-/dca/7 ON  -2.4
+/dca/7 ON  -1.1
 /dca/7/config "AC-GUIT" 1 GN
-/dca/8 ON  -5.0
+/dca/8 ON  -4.3
 /dca/8/config "BASS" 1 RD
 /fx/1 VRM
 /fx/1/source MIX13 MIX13
@@ -1934,7 +1934,7 @@
 /outputs/main/09/delay OFF   0.3
 /outputs/main/10 0 <-EQ OFF
 /outputs/main/10/delay OFF   0.3
-/outputs/main/11 0 <-EQ OFF
+/outputs/main/11 74 <-EQ OFF
 /outputs/main/11/delay OFF   0.3
 /outputs/main/12 41 <-EQ OFF
 /outputs/main/12/delay OFF   0.3
@@ -1986,8 +1986,8 @@
 /outputs/p16/16/iQ OFF none Linear 0
 /outputs/aes/01 1 POST OFF
 /outputs/aes/02 2 POST OFF
-/outputs/rec/01 1 <-EQ
-/outputs/rec/02 2 <-EQ
+/outputs/rec/01 20 <-EQ
+/outputs/rec/02 21 <-EQ
 /headamp/000 +46.5 OFF
 /headamp/001 +37.0 OFF
 /headamp/002 +34.0 OFF
@@ -2034,7 +2034,7 @@
 /headamp/043 +20.0 OFF
 /headamp/044 +43.0 ON
 /headamp/045 +49.0 ON
-/headamp/046 +31.0 OFF
+/headamp/046 +27.0 OFF
 /headamp/047 +34.5 ON
 /headamp/048 -0.5 ON
 /headamp/049 +12.0 OFF
